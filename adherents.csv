@@ -1,0 +1,3 @@
+id,nom,prenom,email,telephone,adresse,dateInscription,typeAbonnement,actif,soldeAmendes
+1,cc,cc,cc@gmail.com,1234567890,jhbcdkjacnj,2026-01-14,Standard,true,0.00
+2,cc,cc,ncc@gmail.com,0676137823,sfdgasdfre,2026-01-15,Premium,true,0.00
